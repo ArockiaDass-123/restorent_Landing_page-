@@ -1,6 +1,6 @@
 # Saffron Table — Restaurant Landing Page
 
-A responsive restaurant landing page built with Next.js App Router, React state and plain CSS.
+A responsive restaurant landing page built with Next.js App Router, React state and CSS.
 
 ## Run it
 
